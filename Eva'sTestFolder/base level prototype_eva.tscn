@@ -1,8 +1,6 @@
 [gd_scene format=4 uid="uid://dw1v7r6wk5xlw"]
 
 [ext_resource type="Script" uid="uid://drvcxtpf6wvu3" path="res://Player/player_character_holder.gd" id="1_a0n20"]
-[ext_resource type="PackedScene" uid="uid://7lw1yr2xg5ye" path="res://Player/Character Scenes/Explorer.tscn" id="2_gxbv4"]
-[ext_resource type="PackedScene" uid="uid://cb3g7rkvm3hel" path="res://Player/Character Scenes/Roller Shark.tscn" id="3_g3q8h"]
 [ext_resource type="Texture2D" uid="uid://j0uvimf66mwa" path="res://Level Art/Floor Tiles1.png" id="4_833ta"]
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="5_53oj3"]
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="6_yghcm"]
@@ -421,11 +419,8 @@ script = ExtResource("6_yghcm")
 
 [node name="Node2D" type="Node2D" unique_id=1246508524]
 
-[node name="Player Character Holder" type="Node" parent="." unique_id=1787809907 node_paths=PackedStringArray("spawn_point") groups=["Player"]]
+[node name="Player Character Holder" type="Node" parent="." unique_id=1787809907 groups=["Player"]]
 script = ExtResource("1_a0n20")
-character_1_scene = ExtResource("2_gxbv4")
-character_2_scene = ExtResource("3_g3q8h")
-spawn_point = NodePath("../Player Spawn Point")
 
 [node name="Player Spawn Point" type="Marker2D" parent="." unique_id=1432454489]
 position = Vector2(-264, -117)
@@ -444,9 +439,11 @@ zoom = Vector2(1.835, 1.835)
 tween_resource = SubResource("Resource_a3gxn")
 follow_damping = true
 follow_damping_value = Vector2(0.1, 0.25)
+draw_limits = true
 metadata/_custom_type_script = "uid://bhexx6mj1xv3q"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1786324642]
+physics_interpolation_mode = 1
 top_level = true
 position = Vector2(-2, -37)
 zoom = Vector2(1.835, 1.835)

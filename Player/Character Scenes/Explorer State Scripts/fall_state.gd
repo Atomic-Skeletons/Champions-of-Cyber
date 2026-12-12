@@ -24,3 +24,6 @@ func _update(delta: float) -> void:
 	
 	if explorer.is_on_floor():
 		dispatch("landed")
+	
+	if explorer.input.is_action_just_pressed("jump"):
+		dispatch("jumped")

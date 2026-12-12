@@ -10,7 +10,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_r1x75")
-joypad_index = -1
 
 [node name="Keyboard Controller" type="VBoxContainer" parent="." unique_id=276026857]
 layout_mode = 2

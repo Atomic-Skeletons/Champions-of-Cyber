@@ -323,7 +323,6 @@ width = 123
 [sub_resource type="Resource" id="Resource_8maqn"]
 script = ExtResource("14_cpg6p")
 hitstun_duration = 1.0
-hitstop_duration = 0.5
 metadata/_custom_type_script = "uid://dh1mpplaeqbu5"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]

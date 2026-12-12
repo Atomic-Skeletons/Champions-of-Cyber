@@ -901,9 +901,6 @@ blackboard_plan = ExtResource("15_phera")
 blackboard_plan = ExtResource("15_phera")
 script = ExtResource("16_fld2v")
 
-[node name="Aerial" type="LimboState" parent="Character States" unique_id=401625594]
-blackboard_plan = ExtResource("15_phera")
-
 [node name="Jump" type="LimboState" parent="Character States" unique_id=1352416961]
 blackboard_plan = SubResource("BlackboardPlan_phera")
 script = ExtResource("16_phera")

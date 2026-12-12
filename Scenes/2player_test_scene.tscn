@@ -8,8 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://bkg77k1q7kyqy" path="res://Level Art/Eva'sBG_Art/Forest_Bg/2ndlayer_forestbg.png" id="6_orm51"]
 [ext_resource type="Texture2D" uid="uid://6r3du18luonn" path="res://Level Art/Eva'sBG_Art/Forest_Bg/FRONT_forestbg.png" id="7_atldi"]
 [ext_resource type="Script" uid="uid://drvcxtpf6wvu3" path="res://Player/player_character_holder.gd" id="8_m6jq8"]
-[ext_resource type="PackedScene" uid="uid://7lw1yr2xg5ye" path="res://Player/Character Scenes/Explorer.tscn" id="9_2l0sa"]
-[ext_resource type="PackedScene" uid="uid://bfukd726rcgk2" path="res://Player/Character Scenes/electric boogaloo.tscn" id="10_xclqn"]
 [ext_resource type="Texture2D" uid="uid://j0uvimf66mwa" path="res://Level Art/Floor Tiles1.png" id="11_43p0j"]
 [ext_resource type="Texture2D" uid="uid://ccgu2y35qsobk" path="res://Level Art/Eva'sTILEMAP/Forest Tiles/EVA'SVERS_tilemap1.0.png" id="12_t1ar8"]
 [ext_resource type="Script" uid="uid://bhexx6mj1xv3q" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="13_2qvwh"]
@@ -911,18 +909,12 @@ color = Color(0.4627451, 0, 1, 0.72156864)
 
 [node name="Player Holders" type="Node" parent="." unique_id=1471035203]
 
-[node name="Player Character Holder" type="Node" parent="Player Holders" unique_id=1787809907 node_paths=PackedStringArray("spawn_point") groups=["Player"]]
+[node name="Player Character Holder" type="Node" parent="Player Holders" unique_id=1787809907 groups=["Player"]]
 script = ExtResource("8_m6jq8")
-character_1_scene = ExtResource("9_2l0sa")
-character_2_scene = ExtResource("10_xclqn")
-spawn_point = NodePath("../../Player Spawn Point")
 
-[node name="Player Character Holder2" type="Node" parent="Player Holders" unique_id=1252703216 node_paths=PackedStringArray("spawn_point") groups=["Player"]]
+[node name="Player Character Holder2" type="Node" parent="Player Holders" unique_id=1252703216 groups=["Player"]]
 script = ExtResource("8_m6jq8")
 player_id = 2
-character_1_scene = ExtResource("9_2l0sa")
-character_2_scene = ExtResource("10_xclqn")
-spawn_point = NodePath("../../Player Spawn Point2")
 
 [node name="Player Spawn Point" type="Marker2D" parent="." unique_id=1432454489]
 position = Vector2(-181, -22)

@@ -218,12 +218,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Player UI" type="VBoxContainer" parent="Player/CanvasLayer/Player GUI/HBoxContainer" unique_id=1956674037 node_paths=PackedStringArray("health_bar_1", "metter_bar_1", "health_bar_2", "metter_bar_2")]
+[node name="Player UI" type="VBoxContainer" parent="Player/CanvasLayer/Player GUI/HBoxContainer" unique_id=1956674037 node_paths=PackedStringArray("health_bar_1", "health_bar_2", "metter_bar_2")]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("4_ioom6")
 health_bar_1 = NodePath("HBoxContainer2/VBoxContainer/Character 1 Health Bar")
-metter_bar_1 = NodePath("HBoxContainer2/VBoxContainer/Character 1 Metter")
 health_bar_2 = NodePath("HBoxContainer3/VBoxContainer/Character 2 Health Bar")
 metter_bar_2 = NodePath("HBoxContainer3/VBoxContainer/Character 2 Metter")
 

@@ -54,7 +54,6 @@ damage = 5
 knockback_angle = 90.0
 knockback_strength = 20.0
 hitstun_duration = 1.0
-hitstop_duration = 0.5
 metadata/_custom_type_script = "uid://dh1mpplaeqbu5"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]

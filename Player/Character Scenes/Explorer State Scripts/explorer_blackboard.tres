@@ -1,3 +1,13 @@
 [gd_resource type="BlackboardPlan" format=3 uid="uid://cxl0dksfseg0a"]
 
 [resource]
+var/move_speed/name = &"move_speed"
+var/move_speed/type = 3
+var/move_speed/value = 100.0
+var/move_speed/hint = 0
+var/move_speed/hint_string = ""
+var/jump_strength/name = &"jump_strength"
+var/jump_strength/type = 3
+var/jump_strength/value = 300.0
+var/jump_strength/hint = 0
+var/jump_strength/hint_string = ""
